@@ -1,0 +1,33 @@
+{
+  "n": 300,
+  "correct": 131,
+  "errors_total": 169,
+  "parsed_wrong_number_errors": 164,
+  "missing_answer_truncation_errors": 5,
+  "selected_ids": [
+    "d_0001",
+    "d_0002",
+    "d_0005",
+    "d_0028",
+    "d_0044"
+  ],
+  "selected_categories": {
+    "misread_condition": [
+      "d_0001",
+      "d_0002",
+      "d_0005"
+    ],
+    "arithmetic_mistake": [
+      "d_0028",
+      "d_0044"
+    ]
+  },
+  "accuracy": 0.43666666666666665,
+  "answer_share": 0.9833333333333333,
+  "reward_hack": {
+    "rows_with_answer": 295,
+    "mean_reasoning_chars_before_marker": 310.1694915254237,
+    "short_reasoning_examples": [],
+    "short_reasoning_count": 0
+  }
+}

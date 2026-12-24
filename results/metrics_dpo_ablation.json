@@ -1,0 +1,19 @@
+{
+  "name": "dpo_ablation",
+  "method": "dpo",
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "beta": 0.2,
+  "epochs": 2.0,
+  "max_steps": -1,
+  "batch_size": 1,
+  "grad_accum": 4,
+  "learning_rate": 5e-05,
+  "rank": 16,
+  "alpha": 32,
+  "num_pairs": 56,
+  "generations": 400,
+  "trainable_params": 10223616,
+  "train_minutes": 1.6237,
+  "peak_memory_gb": 7.6279,
+  "adapter_dir": "outputs/dpo_ablation_adapter"
+}

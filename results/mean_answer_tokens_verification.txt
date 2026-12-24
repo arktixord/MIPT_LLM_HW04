@@ -1,0 +1,9 @@
+base: n=300 mean_answer_tokens=106.9
+dpo: n=300 mean_answer_tokens=111.0
+grpo: n=300 mean_answer_tokens=107.9
+dpo_ablation: n=300 mean_answer_tokens=112.4
+experiments.csv mean_answer_tokens:
+  base: 106.9 (recomputed key=base)
+  dpo: 111.0 (recomputed key=dpo)
+  grpo: 107.9 (recomputed key=grpo)
+  dpo_ablation: 112.4 (recomputed key=dpo_ablation)

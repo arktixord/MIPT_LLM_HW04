@@ -1,0 +1,10 @@
+{
+  "name": "base",
+  "method": "base",
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "generations": 0,
+  "train_minutes": 0.0,
+  "dev_accuracy": 0.47,
+  "answer_share": 0.923333,
+  "note": "base model: no training; values are from dev evaluation (report_stats.json)"
+}

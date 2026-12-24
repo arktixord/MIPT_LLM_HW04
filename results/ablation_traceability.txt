@@ -1,0 +1,16 @@
+ABLATION TRACEABILITY (final beta=0.2 adapter)
+ablation train: train_dpo.py --name dpo_ablation --beta 0.2 --pairs-file outputs/pairs.jsonl --pair-stats outputs/pair_stats.json --output-dir outputs/dpo_ablation_adapter --metrics-out outputs/metrics_dpo_ablation.json (lr=5e-5, epochs=2, batch=1, grad_accum=4)
+adapter_model.safetensors sha256: 36297c6794c28ee617694095b89ce77d2faa3bc2765f26cd80d89c9618b0a5dd
+adapter config: peft_type=LORA r=16 alpha=32 dropout=0.05 target_modules=['down_proj', 'gate_proj', 'in_proj_qkv', 'in_proj_z', 'k_proj', 'o_proj', 'out_proj', 'q_proj', 'up_proj', 'v_proj']
+metrics_dpo_ablation.json: beta=0.2 lr=5e-05 epochs=2.0 batch=1 grad_accum=4 num_pairs=56 generations=400 train_minutes=1.6237 peak_memory_gb=7.6279
+outputs/dpo_ablation_adapter/adapter_config.json: mtime=2026-12-23T20:18:15.640654+00:00 size=1249
+outputs/dpo_ablation_adapter/adapter_model.safetensors: mtime=2026-12-23T20:18:15.633744+00:00 size=40934752
+outputs/metrics_dpo_ablation.json: mtime=2026-12-23T20:18:16.129669+00:00 size=403
+outputs/dev_answers_dpo_ablation.jsonl: mtime=2026-12-23T20:54:55.559411+00:00 size=106649
+outputs/report_stats.json: mtime=2026-12-23T20:56:21.025723+00:00 size=3777
+experiments.csv: mtime=2026-12-23T20:56:21.023281+00:00 size=202
+dev answers regenerated from the final adapter with: predict.py --adapter outputs/dpo_ablation_adapter --input data/dev.jsonl --output outputs/dev_answers_dpo_ablation.jsonl
+ablation dev accuracy before regeneration (stale report_stats/experiments): 0.5167 (share 0.9767)
+ablation dev accuracy after regeneration: 0.533333 (share 0.97)
+comparison ablation(beta=0.2) vs dpo(beta=0.1): {"only_new": 23, "only_base": 16, "delta": 0.023333, "p_value": 0.336784}
+final-run logs preserved in results/logs/ and outputs/logs/final/: dpo_train.log (lr=5e-5), dpo_ablation.log (beta=0.2), grpo_train.log, dpo_predict.log, ablation_dev_predict.log, ablation_dev_score.log.

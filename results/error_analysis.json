@@ -1,0 +1,58 @@
+{
+  "accuracy": 0.43666666666666665,
+  "answer_share": 0.9833333333333333,
+  "total_errors": 169,
+  "selected": [
+    {
+      "id": "d_0001",
+      "question": "The capacity of Karson's home library is 400 books. If he currently has 120 books, how many more books does he have to buy to make his library 90% full?",
+      "expected": "240",
+      "got": "132",
+      "answer_field": "132",
+      "reason": "неверное число",
+      "text": "Karson's library has a total capacity of 400 books. He currently has 120 books, so the remaining space is 400 - 120 = 280 books. To make the library 90% full, he needs 90% of 280 books, which is 0.9 * 280 = 252 books. The number of additional books he needs to buy is 252 - 120 = 132.\n\n#### 132"
+    },
+    {
+      "id": "d_0002",
+      "question": "Mary and her two friends agreed to evenly pay for the cost of 2 pounds of chicken. Mary's mother went to the grocery and bought the 2-pound chicken, 3 pounds of beef that cost $4 per pound, and a liter of oil that costs $1. If Mary's mother paid a total of $16 for the grocery, how much should Mary and her two friends pay each for the chicken?",
+      "expected": "1",
+      "got": "3",
+      "answer_field": "3",
+      "reason": "неверное число",
+      "text": "Mary and her two friends agreed to evenly pay for the cost of 2 pounds of chicken. Since the cost is $4 per pound, the total cost for the chicken is $4 \\times 2 = $8. Mary's mother paid a total of $16 for the grocery, which includes the chicken, beef, and oil. To find out how much each person pays, we first determine the cost of the other items. The beef costs $4 \\times 3 = $12, and the oil costs $1 \\times 1 = $1. The total cost of the other items is $12 + $1 = $13. Since Mary's mother paid $16 for the entire grocery, the cost of the chicken is $16 - $13 = $3. Therefore, each person pays $3 for the chicken.\n\n#### 3"
+    },
+    {
+      "id": "d_0005",
+      "question": "Bill gets paid $20 every hour he works up to a total of 40 hours, after which he gets paid double that amount per hour.  How much does Bill get paid for a 50-hour workweek?",
+      "expected": "1200",
+      "got": "1000",
+      "answer_field": "1000",
+      "reason": "неверное число",
+      "text": "Bill works 40 hours at $20 per hour, which equals $800. After that, he works 10 more hours at double the rate, so $20 per hour. This means he earns $20 * 10 = $200 for the extra hours. Adding the two amounts together, $800 + $200 = $1000.\n\n#### 1000"
+    },
+    {
+      "id": "d_0028",
+      "question": "There is a very large room that has 4 tables, 1 sofa and 2 chairs that have 4 legs each.  There are also 3 tables with 3 legs each, 1 table with 1 leg, and 1 rocking chair with 2 legs.  How many legs are there in the room?",
+      "expected": "40",
+      "got": "39",
+      "answer_field": "39",
+      "reason": "неверное число",
+      "text": "To find the total number of legs, we first count the legs for each object:\n- 4 tables × 4 legs = 16 legs\n- 1 sofa × 4 legs = 4 legs\n- 2 chairs × 4 legs = 8 legs\n- 3 tables × 3 legs = 9 legs\n- 1 table × 1 leg = 1 leg\n- 1 rocking chair × 2 legs = 2 legs\n\nAdding these together: 16 + 4 + 8 + 9 + 1 + 2 = 39.\n\n#### 39"
+    },
+    {
+      "id": "d_0044",
+      "question": "A factory manufactures cars with 5 doors. The factory was planning to produce 200 cars but due to metal shortages, they decreased the production by 50 cars. Due to a pandemic, they also had to cut production by another 50%. How many doors will the factory produce?",
+      "expected": "375",
+      "got": "500",
+      "answer_field": "500",
+      "reason": "неверное число",
+      "text": "The original production was 200 cars with 5 doors each, totaling 1000 doors. After the metal shortage, the production decreased by 50 cars, resulting in 150 cars. Since the pandemic cut production by 50%, the new production is 150 divided by 1.5, which equals 100 cars. Each car has 5 doors, so the total number of doors produced is 100 multiplied by 5, which equals 500 doors.\n\n#### 500"
+    }
+  ],
+  "reward_hack": {
+    "rows_with_answer": 295,
+    "mean_reasoning_chars_before_marker": 310.1694915254237,
+    "short_reasoning_examples": [],
+    "short_reasoning_count": 0
+  }
+}

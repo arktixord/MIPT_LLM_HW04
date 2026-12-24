@@ -1,0 +1,32 @@
+{
+  "ref_n": 1319,
+  "files": {
+    "test_answers_base.jsonl": {
+      "n": 1319,
+      "unique_ids": 1319,
+      "ids_match_test_inputs": true,
+      "keys_ok": true,
+      "answer_share": 0.9083,
+      "field_mismatch": 0,
+      "sha256": "dfdf42e87d215b0bc7265cc81307f4c4ae8ab357d8558f335c1563e2fcb89e1c"
+    },
+    "test_answers_dpo.jsonl": {
+      "n": 1319,
+      "unique_ids": 1319,
+      "ids_match_test_inputs": true,
+      "keys_ok": true,
+      "answer_share": 0.9575,
+      "field_mismatch": 0,
+      "sha256": "adb7fae8f31b2f369a21d227fcdd19b14c0e5b6db927382c7b6e28877ccaedff"
+    },
+    "test_answers_grpo.jsonl": {
+      "n": 1319,
+      "unique_ids": 1319,
+      "ids_match_test_inputs": true,
+      "keys_ok": true,
+      "answer_share": 0.9704,
+      "field_mismatch": 0,
+      "sha256": "31fc573fdf9f632b68dd0266378f9c22c41ccf231b0952e7b9890b07b344cdd7"
+    }
+  }
+}

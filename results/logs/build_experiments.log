@@ -1,0 +1,6 @@
+base: accuracy=0.4700 answer_share=0.9233 n=300
+dpo: accuracy=0.5100 answer_share=0.9800 n=300
+grpo: accuracy=0.4367 answer_share=0.9833 n=300
+dpo_ablation: accuracy=0.5333 answer_share=0.9700 n=300
+Wrote 4 rows to experiments.csv
+Wrote stats to outputs/report_stats.json

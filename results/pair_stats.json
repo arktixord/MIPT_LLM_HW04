@@ -1,0 +1,16 @@
+{
+  "num_tasks": 100,
+  "num_solutions": 4,
+  "total_generations": 400,
+  "num_pairs": 56,
+  "pair_rate": 0.56,
+  "counts": {
+    "all_correct": 5,
+    "all_wrong": 39,
+    "mixed": 56
+  },
+  "generation_minutes": 6.4776,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "seed": 42
+}

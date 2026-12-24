@@ -1,0 +1,173 @@
+{
+  "scores": {
+    "base": {
+      "accuracy": 0.47,
+      "answer_share": 0.923333,
+      "field_mismatch": 0,
+      "n": 300
+    },
+    "dpo": {
+      "accuracy": 0.51,
+      "answer_share": 0.98,
+      "field_mismatch": 0,
+      "n": 300
+    },
+    "grpo": {
+      "accuracy": 0.436667,
+      "answer_share": 0.983333,
+      "field_mismatch": 0,
+      "n": 300
+    },
+    "dpo_ablation": {
+      "accuracy": 0.533333,
+      "answer_share": 0.97,
+      "field_mismatch": 0,
+      "n": 300
+    }
+  },
+  "comparisons": {
+    "dpo_vs_base": {
+      "only_new": 42,
+      "only_base": 30,
+      "delta": 0.04,
+      "p_value": 0.194505
+    },
+    "grpo_vs_base": {
+      "only_new": 37,
+      "only_base": 47,
+      "delta": -0.033333,
+      "p_value": 0.326134
+    },
+    "dpo_vs_grpo": {
+      "only_new": 49,
+      "only_base": 27,
+      "delta": 0.073333,
+      "p_value": 0.01544
+    },
+    "ablation_vs_dpo": {
+      "only_new": 23,
+      "only_base": 16,
+      "delta": 0.023333,
+      "p_value": 0.336784
+    }
+  },
+  "metrics": {
+    "base": {
+      "generations": 0,
+      "train_minutes": 0.0,
+      "method": "base",
+      "name": "base"
+    },
+    "dpo": {
+      "name": "dpo",
+      "method": "dpo",
+      "model_id": "Qwen/Qwen3.5-0.8B",
+      "beta": 0.1,
+      "epochs": 2.0,
+      "max_steps": -1,
+      "batch_size": 1,
+      "grad_accum": 4,
+      "learning_rate": 5e-05,
+      "rank": 16,
+      "alpha": 32,
+      "num_pairs": 56,
+      "generations": 400,
+      "trainable_params": 10223616,
+      "train_minutes": 1.6313,
+      "peak_memory_gb": 7.6279,
+      "adapter_dir": "outputs/dpo_adapter"
+    },
+    "grpo": {
+      "name": "grpo",
+      "method": "grpo",
+      "model_id": "Qwen/Qwen3.5-0.8B",
+      "num_tasks": 100,
+      "steps": 50,
+      "num_generations": 4,
+      "batch_size": 2,
+      "grad_accum": 4,
+      "generations": 400,
+      "learning_rate": 5e-05,
+      "beta": 0.0,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_completion_length": 256,
+      "format_bonus": 0.1,
+      "rank": 16,
+      "alpha": 32,
+      "trainable_params": 10223616,
+      "train_minutes": 17.4209,
+      "peak_memory_gb": 9.4132,
+      "adapter_dir": "outputs/grpo_adapter"
+    },
+    "dpo_ablation": {
+      "name": "dpo_ablation",
+      "method": "dpo",
+      "model_id": "Qwen/Qwen3.5-0.8B",
+      "beta": 0.2,
+      "epochs": 2.0,
+      "max_steps": -1,
+      "batch_size": 1,
+      "grad_accum": 4,
+      "learning_rate": 5e-05,
+      "rank": 16,
+      "alpha": 32,
+      "num_pairs": 56,
+      "generations": 400,
+      "trainable_params": 10223616,
+      "train_minutes": 1.6237,
+      "peak_memory_gb": 7.6279,
+      "adapter_dir": "outputs/dpo_ablation_adapter"
+    }
+  },
+  "pair_stats": {
+    "num_tasks": 100,
+    "num_solutions": 4,
+    "total_generations": 400,
+    "num_pairs": 56,
+    "pair_rate": 0.56,
+    "counts": {
+      "all_correct": 5,
+      "all_wrong": 39,
+      "mixed": 56
+    },
+    "generation_minutes": 6.4776,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "seed": 42
+  },
+  "experiments_rows": [
+    {
+      "name": "base",
+      "method": "base",
+      "generations": 0,
+      "train_minutes": 0.0,
+      "dev_accuracy": 0.47,
+      "mean_answer_tokens": 106.9
+    },
+    {
+      "name": "dpo",
+      "method": "dpo",
+      "generations": 400,
+      "train_minutes": 1.63,
+      "dev_accuracy": 0.51,
+      "mean_answer_tokens": 111.0
+    },
+    {
+      "name": "grpo",
+      "method": "grpo",
+      "generations": 400,
+      "train_minutes": 17.42,
+      "dev_accuracy": 0.4367,
+      "mean_answer_tokens": 107.9
+    },
+    {
+      "name": "dpo_ablation",
+      "method": "dpo",
+      "generations": 400,
+      "train_minutes": 1.62,
+      "dev_accuracy": 0.5333,
+      "mean_answer_tokens": 112.4
+    }
+  ]
+}
